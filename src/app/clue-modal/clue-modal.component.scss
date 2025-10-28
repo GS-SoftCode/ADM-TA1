@@ -1,0 +1,45 @@
+.modal-content {
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+.modal-content h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.NoDataModal {
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
+}
+
+.invalidUsernameModal {
+  background: linear-gradient(135deg, #ff4757, #ff3838);
+}
+
+.invalidPasswordModal {
+  background: linear-gradient(135deg, #ff6348, #ff4757);
+}
+
+.changesSavedModal {
+  background: linear-gradient(135deg, #2ed573, #1dd1a1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  .modal-content h2 {
+    font-size: 16px;
+  }
+}

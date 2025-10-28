@@ -1,0 +1,16 @@
+
+<div class="modal-content NoDataModal" *ngIf="modalType === 'NoDataModal'">
+    <h2>Ingresa Datos para actualizar</h2>
+  </div>
+
+  <div class="modal-content invalidUsernameModal" *ngIf="modalType === 'invalidUsernameModal'">
+    <h2>El nombre de usuario no debe contener espacios.</h2>
+  </div>
+
+  <div class="modal-content invalidPasswordModal" *ngIf="modalType === 'invalidPasswordModal'">
+    <h2>La contraseña debe tener al menos 8 caracteres.</h2>
+  </div>
+
+  <div class="modal-content changesSavedModal" *ngIf="modalType === 'changesSavedModal'">
+    <h2>Cambios guardados exitosamente.</h2>
+  </div>
